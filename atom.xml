@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://znull.github.io/werk-feed/workouts.atom</id>
   <title>Crossfit Werk WODs</title>
-  <updated>2026-11-29T16:49:22.277515+00:00</updated>
+  <updated>2026-11-30T12:20:42.511984+00:00</updated>
   <link href="https://znull.github.io/werk-feed/workouts.atom" rel="self"/>
   <link href="https://crossfitwerk.de/workout-of-the-day" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -10741,21 +10741,21 @@ This workout is in honor of these soldiers, one month after the murderous rampag
   <entry>
     <id>dc32611e-1b97-5f5e-9464-7f0a7a426f80</id>
     <title>Workout for Mon Nov 30, 2026</title>
-    <updated>2026-11-29T04:21:42.688986+01:00</updated>
-    <content type="html">&lt;h3&gt;Bench Press : 1 Rep Max&lt;/h3&gt;&lt;br/&gt;
-&lt;p&gt;Log your best Bench Press 1 rep max lift.
-&lt;br/&gt;&lt;br/&gt;
-Only log the heaviest 1 rep, do not include sets prior to it.&lt;/p&gt;
-&lt;br/&gt;&lt;br/&gt;
-&lt;h3&gt;5 RFT: Chest-to-bar Pull-ups, Goblet Lunges, and Double Unders&lt;/h3&gt;&lt;br/&gt;
+    <updated>2026-11-30T12:28:36.806808+01:00</updated>
+    <content type="html">&lt;h3&gt;5 RFT: Chest-to-bar Pull-ups, Goblet Lunges, and Double Unders&lt;/h3&gt;&lt;br/&gt;
 &lt;p&gt;5 rounds for time of:&lt;br/&gt;
 12 Chest-to-bar Pull-ups&lt;br/&gt;
 10 Goblet Lunges, 24/16 kg&lt;br/&gt;
 30 Double Unders&lt;/p&gt;
 &lt;br/&gt;&lt;br/&gt;
+&lt;h3&gt;Back Squat : 1 Rep Max&lt;/h3&gt;&lt;br/&gt;
+&lt;p&gt;Log your best Back Squat 1 rep max lift.
+&lt;br/&gt;&lt;br/&gt;
+Only log the heaviest 1 rep, do not include sets prior to it.&lt;/p&gt;
+&lt;br/&gt;&lt;br/&gt;
 </content>
-    <link href="https://www.beyondthewhiteboard.com/workouts/20783-bench-press-1-rep-max?ed=2026-11-30&amp;g%5B%5D=4491&amp;r=&amp;sd=2026-11-30"/>
     <link href="https://www.beyondthewhiteboard.com/workouts/19708731-5-rft-chest-to-bar-pull-ups-goblet-lunges-and-double-unders?ed=2026-11-30&amp;g%5B%5D=4491&amp;r=&amp;sd=2026-11-30"/>
+    <link href="https://www.beyondthewhiteboard.com/workouts/440-back-squat-1-rep-max?ed=2026-11-30&amp;g%5B%5D=4491&amp;r=&amp;sd=2026-11-30"/>
     <published>2026-11-29T04:21:42.688986+01:00</published>
   </entry>
   <entry>
