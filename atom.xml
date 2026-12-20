@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://znull.github.io/werk-feed/workouts.atom</id>
   <title>Crossfit Werk WODs</title>
-  <updated>2026-12-19T12:14:54.732122+00:00</updated>
+  <updated>2026-12-20T04:11:47.489619+00:00</updated>
   <link href="https://znull.github.io/werk-feed/workouts.atom" rel="self"/>
   <link href="https://crossfitwerk.de/workout-of-the-day" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -11213,5 +11213,67 @@ Army Staff Sgt. Jack M. Martin III, 26, of Bethany, Oklahoma, assigned to the 3r
 </content>
     <link href="https://www.beyondthewhiteboard.com/workouts/94530-jack?ed=2026-12-20&amp;g%5B%5D=4491&amp;r=&amp;sd=2026-12-20"/>
     <published>2026-12-13T04:23:57.395268+01:00</published>
+  </entry>
+  <entry>
+    <id>903151ed-eb32-5a14-861e-c9ea3f6be19d</id>
+    <title>Workout for Mon Dec 21, 2026</title>
+    <updated>2026-12-20T04:20:02.819310+01:00</updated>
+    <content type="html">&lt;h3&gt;Every 2 mins for 10 mins: Bench Press&lt;/h3&gt;&lt;br/&gt;
+&lt;p&gt;3 Bench Press, 75% 1RM
+&lt;br/&gt;&lt;br/&gt;
+Every 2 mins for 10 mins.&lt;/p&gt;
+&lt;br/&gt;&lt;br/&gt;
+&lt;h3&gt;AMRAP 14 mins: Row Calories, Wall Balls, and Hand Release Push-ups&lt;/h3&gt;&lt;br/&gt;
+&lt;p&gt;Complete as many rounds as possible in 14 mins of:&lt;br/&gt;
+20/16 Row Calories&lt;br/&gt;
+15 Wall Balls, 9/6 kg&lt;br/&gt;
+12 Hand Release Push-ups&lt;/p&gt;
+&lt;br/&gt;&lt;br/&gt;
+</content>
+    <link href="https://www.beyondthewhiteboard.com/workouts/6126359-every-2-mins-for-10-mins-bench-press?ed=2026-12-21&amp;g%5B%5D=4491&amp;r=&amp;sd=2026-12-21"/>
+    <link href="https://www.beyondthewhiteboard.com/workouts/19779034-amrap-14-mins-row-calories-wall-balls-and-hand-release-push-ups?ed=2026-12-21&amp;g%5B%5D=4491&amp;r=&amp;sd=2026-12-21"/>
+    <published>2026-12-20T04:20:02.819310+01:00</published>
+  </entry>
+  <entry>
+    <id>1a20cae4-42d6-5042-8ef5-48e418281caa</id>
+    <title>Workout for Tue Dec 22, 2026</title>
+    <updated>2026-12-20T04:20:03.819310+01:00</updated>
+    <content type="html">&lt;h3&gt;Deadlift : 5x3 at 75% 1RM&lt;/h3&gt;&lt;br/&gt;
+&lt;p&gt;Deadlift 5x3 at 75% 1RM
+&lt;br/&gt;&lt;br/&gt;
+Rest as needed between sets.&lt;/p&gt;
+&lt;br/&gt;&lt;br/&gt;
+&lt;h3&gt;10 RFT: Sumo Deadlift High-pulls and Double Unders&lt;/h3&gt;&lt;br/&gt;
+&lt;p&gt;10 rounds for time of:&lt;br/&gt;
+9 Sumo Deadlift High-pulls, 52.5/35 kg&lt;br/&gt;
+35 Double Unders&lt;/p&gt;
+&lt;br/&gt;&lt;br/&gt;
+</content>
+    <link href="https://www.beyondthewhiteboard.com/workouts/2038535-deadlift-5x3-at-75-1rm?ed=2026-12-22&amp;g%5B%5D=4491&amp;r=&amp;sd=2026-12-22"/>
+    <link href="https://www.beyondthewhiteboard.com/workouts/19779035-10-rft-sumo-deadlift-high-pulls-and-double-unders?ed=2026-12-22&amp;g%5B%5D=4491&amp;r=&amp;sd=2026-12-22"/>
+    <published>2026-12-20T04:20:03.819310+01:00</published>
+  </entry>
+  <entry>
+    <id>f7df8c61-2c91-5840-a20d-28a60db3b3c6</id>
+    <title>Workout for Wed Dec 23, 2026</title>
+    <updated>2026-12-20T04:20:04.819310+01:00</updated>
+    <content type="html">&lt;h3&gt;Teams of 2, 12 Days of Christmas x Groundhog Day, Werk Edition&lt;/h3&gt;&lt;br/&gt;
+&lt;p&gt;For time:&lt;br/&gt;
+1 Burpee&lt;br/&gt;
+2 Push Press, 42.5/30 kg&lt;br/&gt;
+3 Front Squats, 42.5/30 kg&lt;br/&gt;
+4 Hang Power Cleans, 42.5/30 kg&lt;br/&gt;
+5 Deadlifts, 42.5/30 kg&lt;br/&gt;
+6 Pull-ups&lt;br/&gt;
+7 Chest-to-bar Pull-ups&lt;br/&gt;
+8 Sit-ups&lt;br/&gt;
+9 V-ups&lt;br/&gt;
+10 Box Jumps, 24/20 in&lt;br/&gt;
+11 Box Step-ups, 30/24 in&lt;br/&gt;
+120 Lateral Hop Over Barbells&lt;/p&gt;
+&lt;br/&gt;&lt;br/&gt;
+</content>
+    <link href="https://www.beyondthewhiteboard.com/workouts/19779036-chipper-burpees-push-press-front-squats-and-9-more?ed=2026-12-23&amp;g%5B%5D=4491&amp;r=&amp;sd=2026-12-23"/>
+    <published>2026-12-20T04:20:04.819310+01:00</published>
   </entry>
 </feed>
