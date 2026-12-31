@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://znull.github.io/werk-feed/workouts.atom</id>
   <title>Crossfit Werk WODs</title>
-  <updated>2026-12-30T12:17:23.190752+00:00</updated>
+  <updated>2026-12-31T12:17:17.819656+00:00</updated>
   <link href="https://znull.github.io/werk-feed/workouts.atom" rel="self"/>
   <link href="https://crossfitwerk.de/workout-of-the-day" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -11435,5 +11435,37 @@ Row, 2027 m&lt;/p&gt;
 </content>
     <link href="https://www.beyondthewhiteboard.com/workouts/19802983-ft-2026-m-3x-burpees-kettlebell-squat-cleans-single-leg-toes-to-bars?ed=2027-01-01&amp;g%5B%5D=4491&amp;r=&amp;sd=2027-01-01"/>
     <published>2026-12-27T04:20:43.473203+01:00</published>
+  </entry>
+  <entry>
+    <id>93eb4709-d074-5ee2-8c95-7143acc0be92</id>
+    <title>Workout for Sat Jan 2, 2027</title>
+    <updated>2026-12-31T12:25:42.132156+01:00</updated>
+    <content type="html">&lt;h3&gt;Welcome 2027&lt;/h3&gt;&lt;br/&gt;
+&lt;p&gt;Complete as many rounds as possible in 20:27 of:&lt;br/&gt;
+20 Wall Balls, 9/6 kg&lt;br/&gt;
+27 Ring Rows&lt;br/&gt;
+20 Box Jumps, 24/20 in&lt;br/&gt;
+2 Bar Muscle-ups&lt;br/&gt;
+7 Dumbbell Devil Press, 22.5/15 kg&lt;/p&gt;
+&lt;br/&gt;&lt;br/&gt;
+</content>
+    <link href="https://www.beyondthewhiteboard.com/workouts/19821314-amrap-20-27-wall-balls-ring-rows-box-jumps-and-2-more?ed=2027-01-02&amp;g%5B%5D=4491&amp;r=&amp;sd=2027-01-02"/>
+    <published>2026-12-31T12:25:42.132156+01:00</published>
+  </entry>
+  <entry>
+    <id>3f46a669-6c18-55e6-b62e-abbf4ab7559a</id>
+    <title>Workout for Sun Jan 3, 2027</title>
+    <updated>2026-12-31T12:25:43.132156+01:00</updated>
+    <content type="html">&lt;h3&gt;DT&lt;/h3&gt;&lt;br/&gt;
+&lt;p&gt;5 rounds for time of:&lt;br/&gt;
+12 Deadlifts, 155/105 lbs&lt;br/&gt;
+9 Hang Power Cleans, 155/105 lbs&lt;br/&gt;
+6 Push Jerks, 155/105 lbs
+&lt;br/&gt;&lt;br/&gt;
+In honor of USAF SSgt Timothy P. Davis, 28, who was killed on Feburary, 20 2009 supporting operations in OEF when his vehicle was struck by an IED. Timothy is survived by his wife Megan and one-year old son T.J.&lt;/p&gt;
+&lt;br/&gt;&lt;br/&gt;
+</content>
+    <link href="https://www.beyondthewhiteboard.com/workouts/2395-dt?ed=2027-01-03&amp;g%5B%5D=4491&amp;r=&amp;sd=2027-01-03"/>
+    <published>2026-12-31T12:25:43.132156+01:00</published>
   </entry>
 </feed>
